@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="ego"/>
+        <attribute name="authors" value="user01"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-17 05:33:44 PM"/>
+        <attribute name="created" value="dXNlcjAxO1VTRVI7MjAyNi0xMi0xNzswNToyNzo1MSBQTTsyMTQ4"/>
+        <attribute name="edited" value="dXNlcjAxO1VTRVI7MjAyNi0xMi0xNzswNTozMzo0MyBQTTsxOzIyNTQ="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="a" type="Integer" array="False" size=""/>
+            <declare name="b" type="Integer" array="False" size=""/>
+            <input variable="a"/>
+            <input variable="b"/>
+            <output expression="a &amp; &quot; va &quot; &amp; b" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

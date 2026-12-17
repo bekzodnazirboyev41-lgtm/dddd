@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="gg"/>
+        <attribute name="authors" value="user01"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-12-01 05:22:05 PM"/>
+        <attribute name="created" value="dXNlcjAxO1VTRVI7MjAyNi0xMi0wMTswNToxNToyOSBQTTsyMTQz"/>
+        <attribute name="edited" value="dXNlcjAxO1VTRVI7MjAyNi0xMi0wMTswNToyMjowNSBQTTsxOzIyNDM="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <output expression="&quot;salom dunyo!&quot;" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
